@@ -1,6 +1,6 @@
 //! Header: `linux/can/bcm.h`
 
-pub use crate::linux::can::*;
+pub(crate) use crate::linux::can::*;
 
 s! {
     pub struct bcm_timeval {

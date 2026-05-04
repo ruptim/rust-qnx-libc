@@ -104,6 +104,7 @@ targets = [
     "armebv7r-none-eabi",
     "armebv7r-none-eabihf",
     "armv7-linux-androideabi",
+    "armv7-unknown-nto-qnx700",
     "armv7-wrs-vxworks-eabihf",
     "armv7r-none-eabi",
     "armv7r-none-eabihf",
@@ -216,3 +217,6 @@ used_underscore_binding = "allow"
 repr_align_removed = "warn"
 # We deprecate things all the time
 global_value_marked_deprecated = "warn"
+
+# [patch.crates-io]
+# cc = {path ="../cc-rs"}

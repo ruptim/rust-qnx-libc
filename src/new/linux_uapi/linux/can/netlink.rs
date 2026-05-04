@@ -1,6 +1,6 @@
 //! Header: `linux/can/netlink.h`
 
-use crate::prelude::*;
+pub(crate) use crate::prelude::*;
 
 s! {
     pub struct can_bittiming {

@@ -1,6 +1,6 @@
 //! Header: `linux/can/error.h`
 
-pub use crate::linux::can::*;
+pub(crate) use crate::linux::can::*;
 
 pub const CAN_ERR_DLC: c_int = 8;
 

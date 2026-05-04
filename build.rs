@@ -47,7 +47,7 @@ const CHECK_CFG_EXTRA: &[(&str, &[&str])] = &[
     ),
     (
         "target_env",
-        &["illumos", "wasi", "aix", "ohos", "nto71_iosock", "nto80"],
+        &["illumos", "wasi", "aix", "ohos", "nto70", "nto71_iosock", "nto80"],
     ),
     (
         "target_arch",
