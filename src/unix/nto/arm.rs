@@ -1,8 +1,7 @@
 use crate::prelude::*;
 
 pub type wchar_t = u32;
-// Note: In QNX 7.0, time_t is 64-bit even on 32-bit ARM to avoid Y2038 issues
-pub type time_t = i64;
+pub type time_t = u32;
 
 s! {
     pub struct arm_fpu_registers {
